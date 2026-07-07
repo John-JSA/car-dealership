@@ -9,7 +9,7 @@ across everyone who visits the site.
 
 1. Go to https://supabase.com, sign in, and create a new project.
 2. Once it's ready, open **SQL Editor > New query**, paste in the contents of
-   `supabase-schema.sql` (included in this folder), and run it. This creates
+   `supabase-schema.sql` (included in this repo), and run it. This creates
    the `cars` and `requests` tables, sets row-level security policies that
    allow public read/insert (there's no login system in this app), and seeds
    two sample listings so the site isn't empty.
